@@ -5,6 +5,8 @@ The Restaurant Order Management System is a desktop-based application developed 
 
 It helps restaurant staff manage food items, customers, orders and billing efficiently.
 
+This project now includes a **Role-Based Login System** - Admin, Staff and Customer have different access.
+
 ## Technologies Used
 - Python 3.11
 - Tkinter (GUI)
@@ -44,6 +46,20 @@ It helps restaurant staff manage food items, customers, orders and billing effic
    - Display Grand Total
    - Save Invoice as Text File
 
+6. **Login System (NEW)**
+   - Role-Based Access Control
+   - Admin - Can access all modules (Dashboard, Food Menu, Customers, Orders, Billing)
+   - Staff - Can access all modules except Customers (Dashboard, Food Menu, Orders, Billing)
+   - Customer - Can access only Dashboard, Food Menu and Orders
+
+## Login Credentials
+
+| Role | Username | Password |
+| :--- | :--- | :--- |
+| Admin | admin | admin123 |
+| Staff | staff | staff123 |
+| Customer | customer | customer123 |
+
 ## Project Structure
 
 ```text
@@ -57,35 +73,3 @@ Restaurant-Order-Management-System/
 ├── billing.py
 ├── .gitignore
 └── README.md
-```
-
-## How to Run the Project
-
-1. Install Python 3.11.
-2. Clone or download this repository.
-3. Open the project folder in VS Code.
-4. Open the terminal.
-5. Run the following command:
-
-```bash
-python main.py
-```
-
-The SQLite database and required tables are created automatically when the application starts.
-
-## Database
-
-This project uses SQLite to store:
-- Customer Information
-- Food Menu Details
-- Order Records
-- Order Items
-
-## Developed By
-
-**Nizamuddin Ansari**
-
-MCA Student
-
-## Project Type
-Academic Project – Restaurant Order Management System
